@@ -1,8 +1,6 @@
 # Prompts
 
-## 1. Video selection and inspection
-
-**LABORATORY 2 — PROMPT 1: Video selection and inspection**
+## Prompt 01 — Video selection and inspection
 
 Create a Python program called `analyze_diffusion.py` for Transport Phenomena Laboratory 2: Diffusion.
 
@@ -19,7 +17,7 @@ Use Python, OpenCV, Matplotlib and tkinter. Keep the code simple and readable.
 
 Do not calculate concentration, perform spatial calibration, or generate graphs yet. Do not modify any Laboratory 1 files or install additional packages.
 
-## 2. Preview frame at 10 seconds
+## Prompt 02 — Preview frame at 10 seconds
 
 Modify `analyze_diffusion.py` so that the video preview displays the frame at 10 seconds instead of the first frame.
 
@@ -29,9 +27,7 @@ If the video is shorter than 10 seconds, use an available frame.
 
 Preserve all existing functionality. Do not add concentration calculations or other features yet. Do not modify the original videos.
 
-## 3. Relative concentration versus time
-
-**LABORATORY 2 — PROMPT 3: Relative concentration versus time**
+## Prompt 03 — Relative concentration versus time
 
 Modify the existing `analyze_diffusion.py` to implement Part A of Laboratory 2: relative ink concentration versus time.
 
@@ -72,9 +68,7 @@ IMPORTANT:
 - Append this instruction to `prompts.md` as Prompt 3.
 After implementing, explain briefly how to test this analysis on the reference video.
 
-## 4. Spatial calibration
-
-**LABORATORY 2 — PROMPT 4: Spatial calibration**
+## Prompt 04 — Spatial calibration
 
 Modify `analyze_diffusion.py` to add spatial calibration for Part B of Laboratory 2.
 
@@ -94,9 +88,7 @@ Requirements:
 10. Append this instruction to `prompts.md` as Prompt 4.
 Keep the interface simple and beginner-friendly.
 
-## 5. Relative concentration versus distance
-
-**LABORATORY 2 — PROMPT 5: Relative concentration versus distance**
+## Prompt 05 — Relative concentration versus distance
 
 Extend the existing Part B in `analyze_diffusion.py` to calculate relative ink concentration versus distance.
 
@@ -130,9 +122,7 @@ Requirements:
 15. Append this instruction to `prompts.md` as Prompt 5.
 Keep the implementation simple and explain how to test Part B with the professor's reference video.
 
-## 6. Improve program navigation
-
-**LABORATORY 2 — PROMPT 6: Improve program navigation**
+## Prompt 06 — Improve program navigation
 
 Improve the user experience in `analyze_diffusion.py`.
 
