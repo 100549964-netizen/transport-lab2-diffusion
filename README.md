@@ -34,6 +34,8 @@ The program computes `C_relative = 1 - I_measurement / I_reference` from graysca
 - `prompts.md`: chronological Copilot prompt history
 - `results/`: saved CSV measurements and figures for the reference, cold, and hot videos
 
+The program automatically saves new analyses in `results/reference/`, `results/cold/` and `results/hot/`. The experimental data and figures already uploaded to this GitHub repository are available in the folders `reference video/`, `cold water/` and `hot water/`, respectively.
+
 Each run writes to a timestamped folder under `results/reference`, `results/cold`, or `results/hot`. Previous results are not overwritten. Original videos are selected separately and must not be placed in this submission archive.
 
 ## Verification
