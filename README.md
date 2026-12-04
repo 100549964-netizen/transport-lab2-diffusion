@@ -1,4 +1,4 @@
-# Laboratory II - Diffusion (UC3M)
+# Laboratory II - Diffusion 
 
 This program measures relative dye concentration versus time (Part A) and versus distance (Part B) in a video of a Petri dish.
 
